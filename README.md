@@ -2,7 +2,20 @@
 
 3D stylized chicken football web game inspired by Rocket League, built for Facebook Instant Games.
 
-## Current build (2026-12-20)
+## Current build (2026-12-28, saved 2026-12-29 before art-style edit)
+- 10-keywords pass applied to the game itself: hard-surface modelling (floodlight towers, segmented ring clamps), IK-style lean into turns, procedural village around the stadium, farm traffic on a ring road that brakes/swerves, wet reflective ground with light rain on the farm pitch, dynamic lights tracking the ball, breakable crates with fracture shards on wall hits/goals, volumetric fire in pitch corners, ghost motion blur + speed lines, speed/possession HUD strip under the score bug
+- Gameplay rules unchanged: 3v3, ring goals radius 6.0, pitch 58x102, Tripo chickens blue/red locked scale, no boost button, no slide, no Santa hats, all decor outside the invisible hidden wall with no collision
+- This snapshot is the pre-art-style version (v39), pushed before the Bicycle Kicks-inspired art-style edit
+
+## Previous build (2026-12-26)
+- Christmas mode: Tripo snowy stadium (built from Ahmed's reference views, segmented), icy ball, banana speed item, falling snow, 10-tier Season Pass; no turkey (Ahmed's decision). Stadium choice (Farm/Christmas) in the Main Menu activates the Christmas UI theme; mobile UI on mobile, wider desktop UI on desktop, especially in the Main Menu
+- Christmas stadium boundaries fixed with the same rounded invisible hidden wall as the farm arena — players/ball cannot enter the visible borders; visible props/barriers have no collision
+- Santa hats removed (all red, made teams unclear)
+- Pitch enlarged ~15% to 58x102 (Ahmed approved: "الملعب تمام"), goal radius still 6.0, chicken/ball size unchanged
+- Modular split started from the safe step: config/shop/characters/profile/menu modules, separate Characters/Skill Tree/Shop/Garage/Rewards pages, gameplay/animation untouched, final publish still one bundled page
+- Game-studio-identity UI redesign (generic AI-looking hub UI rejected by Ahmed)
+
+## Previous build (2026-12-20)
 - **3v3** (restored after a 2v2 trial): player + 2 AI teammates vs 3 reds, triangle formation (striker / wide support / goalside cover, no fixed goalkeeper)
 - Tripo animated chickens for all six players (blue team / red team recolor), locked constant scale — no grow/shrink during animation
 - Enlarged chickens and ball; ball glow kept subtle so it stays visible without blinding
@@ -32,4 +45,4 @@
 Optimized GLBs are kept locally for now (binary snapshot limit): chicken ~1.4MB, stadium ~1.4MB. See `assets/README.md`.
 
 ## Publishing state
-The public web link still serves the 2026-12-19 build; this 2026-12-20 build is saved here as the development snapshot and is not yet published to that link.
+The public web link still serves the 2026-12-19 build; this 2026-12-28 build is saved here as the development snapshot (`game/index.html`, self-contained export) and is not yet published to that link.
